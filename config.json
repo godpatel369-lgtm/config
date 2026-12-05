@@ -1,10 +1,8 @@
 {
-  "ver": "1.0.0",
-  "force": true,
-  "upUrl": "https://user-update-link.com",
-  "tg": "https://t.me/unfairhacks",
-  "yt": "https://youtube.com/unfairytt",
-  "m1": "1. Welcome to our SPOTIFY. 😊",
-  "m2": "2. Join Telegram for updates.",
-  "m3": "3. Support us here."
+  "redirect": false,
+  "appname": "MOVIE BOX",
+  "DEVLOPEDR": "UNFAIRBHAI",
+  "telegram": "https://t.me/unfairhacks",
+  "youtube": "https://youtube.com/@unfairytt"
+  "discription": "movie box new apk unlimited use no any problem use and send findback @UNFAIRBHAI",
 }
